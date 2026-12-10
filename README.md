@@ -1,24 +1,11 @@
-# Hi, I'm Sude
+<div align="center">
 
-Software engineering student in Istanbul. I build web and mobile apps where AI does a real job, and I care about the details that make them feel finished.
+<img src="assets/header.svg" alt="Sudenur Şekerci, software engineer" width="830">
+<img src="assets/stats.svg" alt="GitHub stats" width="830">
+<img src="assets/stack.svg" alt="Tech stack" width="830">
 
-## Featured projects
+<a href="https://github.com/sudenurSekerci/Biosync"><img src="assets/card-biosync.svg" alt="BioSync" width="270"></a>
+<a href="https://github.com/sudenurSekerci/HobbyBuddy.AI"><img src="assets/card-hobbybuddy.svg" alt="HobbyBuddy.AI" width="270"></a>
+<a href="https://github.com/sudenurSekerci/hand-gesture-mouse-control"><img src="assets/card-gesture.svg" alt="Hand Gesture Mouse" width="270"></a>
 
-**[BioSync](https://github.com/sudenurSekerci/Biosync)** · [live demo](https://biosync-app-blond.vercel.app)
-Matches leftover agricultural by-products with businesses that can reuse them. A photo of the listing goes through Gemini Vision for a quality check, then a matching algorithm finds the best buyer within 50 km and shows it on a map.
-Expo · React Native · TypeScript · Node.js · Express · Gemini API
-
-**[HobbyBuddy.AI](https://github.com/sudenurSekerci/HobbyBuddy.AI)** · [live demo](https://hobbybuddyai.vercel.app/) · [video](https://youtu.be/7U_kriwfjc0)
-Turns your interests, weekly time and budget into a four-week hobby plan with tasks, resources and badges, generated with Gemini and served from Vercel functions.
-JavaScript · Tailwind · Gemini API · Vercel
-
-**[Hand Gesture Mouse Control](https://github.com/sudenurSekerci/hand-gesture-mouse-control)**
-Moves the cursor with hand gestures through a webcam, a computer vision project.
-
-## What I work with
-
-TypeScript · React · React Native (Expo) · Node.js · Express · Nuxt · ASP.NET (C#) · Python · Gemini API
-
-## Now
-
-Building my first AI agent project, and working toward robotics and autonomous systems.
+</div>
